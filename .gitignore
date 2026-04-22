@@ -1,0 +1,58 @@
+# ── Python ──────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg-info/
+*.egg
+dist/
+build/
+.eggs/
+
+# ── Virtual environment ─────────────────────────
+venv/
+.venv/
+env/
+
+# ── Environment variables ───────────────────────
+.env
+docker/.env
+!.env.example
+
+# ── SQLite databases ────────────────────────────
+data/*.db
+data/*.sqlite
+data/*.sqlite3
+
+# ── Docker data volumes (runtime-generated) ─────
+data/qdrant_storage/
+data/minio_storage/
+
+# ── Logs ────────────────────────────────────────
+logs/
+*.log
+
+# ── Uploaded / generated brochures ──────────────
+data/brochures/
+data/uploads/
+
+# ── pytest / coverage ───────────────────────────
+.pytest_cache/
+.coverage
+htmlcov/
+
+# ── IDE / editors ───────────────────────────────
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ── OS files ────────────────────────────────────
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ── Claude / internal notes ─────────────────────
+.claude/
+CLAUDE.md
+fix/
